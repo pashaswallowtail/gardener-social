@@ -435,8 +435,8 @@ var CFG = {
   contact: "pashaswallowtail@outlook.com"
 };
 var QS = new URLSearchParams(location.search);
-var ROOM = (QS.get("room") || "2026").replace(/[^a-zA-Z0-9_-]/g, "") || "2026";
-var TOPIC = "bloom-garden-pasha" + ROOM;
+var ROOM = (new URLSearchParams(location.search).get("room") || "garden‑rk92hs7dnq").replace(/[^a-zA-Z0-9_-]/g, "");
+var TOPIC = "bloom‑garden‑" + ROOM;
 var LS = "bloom_v5_" + ROOM;
 var KEEPER_LS = "bloom_keeper_v5_" + ROOM;
 var KEEPER_USER = "pasha";
